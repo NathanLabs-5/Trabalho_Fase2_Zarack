@@ -1,0 +1,54 @@
+/* =========================================
+   PÁGINA DEDICADA DE CONSULTA
+========================================= */
+.pagina-consulta {
+    min-height: calc(100vh - 100px);
+    padding: 9rem 0 5rem;
+    background-color: var(--bg-dark);
+}
+
+.caixa-consulta {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.form-pagina {
+    background-color: var(--bg-dark-elevated);
+    border: 1px solid var(--border-subtle);
+    padding: 2.5rem;
+    border-radius: 6px;
+}
+
+.rotulo-campo {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #bbbbbb;
+    margin-bottom: 0.5rem;
+}
+
+.campo-form {
+    margin-bottom: 1rem;
+}
+
+.campo-form-ultimo {
+    margin-bottom: 1.5rem;
+}
+
+.linha-dupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 575px) {
+    .form-pagina {
+        padding: 1.5rem;
+    }
+
+    .linha-dupla {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,146 @@
+*{
+    margin: 0; /* espaço entre a borda e o elemento vizinho que é nesse caso o limite da tela*/
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar { /* classe pai */
+    display: flex; /* flexbox */
+    justify-content: space-between; /* aplica espaços entre os itens do flexbox e os jogam para as pontas*/
+    align-items: center; /* alinha os itens no centro */
+    padding: 15px; /* espaço entre o conteudo e a borda */
+    background-color: #1f2937; /* cor de fundo */
+    position: relative; /* posição de referência para os objetos filhos dessa classe, ou seja os elementos filhos usam a refência da classe pai ao inves da tela */
+        /* obs: o relative sozinho não muda nada ele trabalha junto com: top, left, right, bottom para poder realmente mudar a posição do elemento mas quando muda esse padrão não tira o elemento da fila ele simplesmente desloca ele de posição */
+}
+
+.logo {
+    color: #ffffff; /* cor da letra */
+    font-size: 15px; /* tamanho da letra */
+    font-weight: bold; /* deixa a letra mais grossa */
+    text-decoration: none; /* tira aquele decorador que mostra que é um link (aquele sublinhado) */
+}
+
+.menu-toggle {
+    display: none; /* culta o checkbox (aquela caixinha clicável) */
+}
+
+.menu {
+    color: #ffffff; 
+    font-size: 30px;
+    cursor: pointer; /* modifica o formato do cursor para aquele de uma mãozinha apontando */
+    user-select: none; /* desativa aquela seleção de texto que deixa azul quando a gente clica na tela e arrasta */
+}
+
+.nav-links {
+    display: none; /* oculta a lista de links */
+    list-style: none; /* retira aqueles marcadores (ex: bolinha, quadrado, etc) que aparece no início dos itens das listas */
+    flex-direction: column; /* direção do flexbox em coluna ou seja de cima para baixo a disposição dos elementos */
+    width: 100%; /* redimenciona o espaço horizontal da linha dos itens da lista para toda a amplitude da tela */
+    background-color: #1f2937; /* cor do fundo */
+    position: absolute; /* a posição absolute permite retirar o elemento da fila do flexbox e aplicar qualquer posição que for passada com o top, left, right ou bottom mas como a classe pai é relative então as mudanças aplicadas são em relação a ele */
+    top: 100%; /* alinha na borda de baixo da referência que no caso é o navbar */
+    left: 0; /* cola no lado esquerdo da referencia que é o navbar mas como o navbar já ocupa a tela toda então ela tambem tá colada com a tela no lado esquerdo */
+    z-index: 10; /* abre o menu na frente, ou seja ele se sobrepõem acima dos outros elementos  */
+}
+
+.nav-links li a {
+    display: block; /* cada item da lista ocupa a linha toda então o usuario pode clicar em qualquer espaço do bloco e não necessariamente no texto para funcionar o link */
+    padding: 15px; /* espaço entre o texto e a borda da lista */
+    color: #ffffff;
+    text-decoration: none; /* retira aquele decorador que mostra que é um link */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* cria a borda só no lado de cima do elementos e o rgba aplica uma cor com transparencia */
+}
+
+.nav-links li a:hover { /* o hover serve para aplicar estilos quando o cursor do mouse está em cima do elemento */
+    background-color: #374151; /* mudar a cor do background quando o cursor fica em cima */
+}
+
+.menu-toggle:checked ~.nav-links{ /* o :checked ~ faz o nav-links (a lista com os menus) aparece na tela quando o menu-toggle estiver marcado (aquele checkbox do input que tá oculto) */
+    display: flex; /* aqui faz a lista que estava com o display oculto (display: none) aparecer na tela na disposição em coluna que eu passei no nav-links */
+}
+
+.banner {
+    position: relative;
+}
+
+.imagem_inicial {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position:top;
+}
+
+.destaques {
+    color: #EBC301;
+}
+
+.negrito {
+    font-weight: bold;
+}
+
+.titulo {
+    position: absolute;
+    bottom: 20%;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.55);
+    font-size: 30px;
+    width: 50%;
+    font-weight: bold;
+    border-left: 10px solid #EBC301;
+}
+
+.conteudo {
+    padding: 20px;
+    text-align: justify;
+    background-color:rgb(161, 145, 97)
+}
+
+.card h3{
+    border-left: 10px solid #EBC301;
+    background:#1f2937;
+    color: #ffffff;
+    padding: 2px;
+}
+
+.card p {
+    padding: 15px;
+    text-indent: 25px;
+}
+
+.card ul{
+    padding-left: 30px;
+    padding-right: 15px;
+    list-style:circle;
+    text-align: justify;
+}
+
+.rodape div {
+    background-color: black;
+    color: rgb(153, 148, 148);
+    padding: 25px;
+}
+
+@media (min-width: 768px){
+    .imagem_inicial {
+        width: 100%;
+        height: 800px;
+        object-fit: cover;
+        object-position: center;
+    }
+    .titulo {
+        position: absolute;
+        bottom: 20%;
+        color: #ffffff;
+        background-color: rgba(0, 0, 0, 0.55);
+        font-size: 60px;
+        width: 50%;
+        font-weight: bold;
+        border-left: 10px solid #EBC301;
+    }
+    .card {
+        width: 720px;
+        align-items: center;
+        margin: 0 auto;
+    }
+}

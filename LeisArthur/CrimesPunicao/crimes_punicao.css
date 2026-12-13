@@ -1,0 +1,563 @@
+
+
+   /* CONFIGURAÇÕES GERAIS */
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --fundo: #0C1422;
+    --fundo-secundario: #111D30;
+    --painel: #15243A;
+    --dourado: #C9A45C;
+    --dourado-claro: #E6CA91;
+    --branco: #F4F2ED;
+    --cinza: #A5AFC0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--fundo);
+    color: var(--branco);
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+   /* CABEÇALHO */
+
+
+.topo {
+    background: #0A111E;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+    padding: 22px 0;
+}
+
+.topo-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.marca strong {
+    color: var(--dourado);
+}
+
+.marca-simbolo {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--dourado);
+    color: var(--dourado);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.navegacao {
+    display: flex;
+    gap: 35px;
+}
+
+.navegacao a {
+    color: var(--cinza);
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navegacao a:hover {
+    color: var(--dourado-claro);
+}
+
+.identificacao {
+    color: var(--dourado);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+
+   /* BANNER PRINCIPAL */
+
+
+.banner {
+    min-height: 470px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            105deg,
+            #172A45 0%,
+            #101D31 50%,
+            #0C1422 100%
+        );
+
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+}
+
+.banner-luz {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right: 8%;
+    top: -180px;
+
+    border: 1px solid rgba(201, 164, 92, 0.13);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 45px rgba(201, 164, 92, 0.025),
+        0 0 0 90px rgba(201, 164, 92, 0.02);
+}
+
+.banner-conteudo {
+    position: relative;
+    z-index: 2;
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+.linha-identificacao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--dourado);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.linha-identificacao span {
+    width: 30px;
+    height: 1px;
+    background: var(--dourado);
+}
+
+.banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 6vw, 68px);
+    line-height: 1.15;
+    margin: 28px 0 20px;
+    max-width: 750px;
+}
+
+.banner h1 span {
+    color: var(--dourado-claro);
+}
+
+.banner-texto {
+    color: var(--cinza);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.botao-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 15px 22px;
+
+    color: var(--fundo);
+    background: var(--dourado);
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.botao-banner:hover {
+    background: var(--dourado-claro);
+    color: var(--fundo);
+    transform: translateY(-3px);
+}
+
+.botao-banner span {
+    font-size: 17px;
+}
+
+.banner-numero {
+    position: absolute;
+    right: 5%;
+    bottom: 45px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--dourado);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.banner-numero div {
+    width: 60px;
+    height: 1px;
+    background: var(--dourado);
+    opacity: 0.5;
+}
+
+
+
+   /* TÍTULO DA SEÇÃO */
+
+
+.conteudo {
+    padding: 100px 0;
+}
+
+.cabecalho-secao {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    gap: 30px;
+}
+
+.etiqueta {
+    color: var(--dourado);
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.cabecalho-secao h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-top: 13px;
+}
+
+.cabecalho-secao p {
+    max-width: 350px;
+    color: var(--cinza);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+
+   /* PAINÉIS DOS CRIMES */
+
+
+
+
+.painel-crime {
+    display: grid;
+    grid-template-columns: 65px 0.9fr 1.4fr;
+
+    background:
+        linear-gradient(
+            110deg,
+            #192A43,
+            #111D30
+        );
+
+    border: 1px solid rgba(201, 164, 92, 0.22);
+
+    margin-bottom: 22px;
+    min-height: 290px;
+
+    position: relative;
+    overflow: hidden;
+
+    transition: 0.35s;
+}
+
+.painel-crime:hover {
+    border-color: var(--dourado);
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.2);
+}
+
+.painel-numero {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 35px;
+
+    background: rgba(201, 164, 92, 0.06);
+    border-right: 1px solid rgba(201, 164, 92, 0.2);
+
+    color: var(--dourado);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.painel-principal {
+    padding: 45px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    border-right: 1px solid rgba(201, 164, 92, 0.2);
+}
+
+.categoria {
+    color: var(--dourado);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.painel-principal h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.painel-resumo {
+    color: var(--cinza);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.painel-informacoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 35px 25px;
+    gap: 25px;
+}
+
+.informacao {
+    padding-left: 15px;
+    border-left: 2px solid rgba(201, 164, 92, 0.5);
+}
+
+.rotulo {
+    color: var(--dourado);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.informacao h4 {
+    font-size: 17px;
+    margin: 15px 0;
+    color: var(--branco);
+    font-weight: 600;
+}
+
+.informacao p {
+    color: var(--cinza);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+   /* LISTAS DE TÓPICOS */
+
+
+.lista-topicos {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.lista-topicos li {
+    color: var(--cinza);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.lista-topicos li::marker {
+    color: var(--dourado);
+}
+
+
+
+   /* MENSAGEM FINAL */
+
+
+.mensagem-final {
+    padding: 90px 0;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            120deg,
+            #172A45,
+            #101A2B
+        );
+
+    border-top: 1px solid rgba(201, 164, 92, 0.2);
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+}
+
+.mensagem-conteudo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 44px);
+    margin: 22px 0;
+}
+
+.mensagem-conteudo h2 span {
+    color: var(--dourado-claro);
+}
+
+.mensagem-conteudo p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.detalhe-final {
+    width: 65px;
+    height: 2px;
+    background: var(--dourado);
+    margin: 35px auto 0;
+}
+
+
+/*  RODAPÉ */
+
+.rodape {
+    background: #080E18;
+    padding: 35px 0;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.rodape p {
+    margin: 0;
+    color: var(--cinza);
+    font-size: 12px;
+}
+
+.copyright {
+    color: var(--dourado);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+
+   /* RESPONSIVIDADE */
+
+
+@media (max-width: 992px) {
+
+    .identificacao {
+        display: none;
+    }
+
+    .painel-crime {
+        grid-template-columns: 55px 1fr;
+    }
+
+    .painel-principal {
+        border-right: none;
+    }
+
+    .painel-informacoes {
+        grid-column: 2;
+        border-top: 1px solid rgba(201, 164, 92, 0.2);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .topo-conteudo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navegacao {
+        gap: 18px;
+    }
+
+    .navegacao a {
+        font-size: 12px;
+    }
+
+    .banner {
+        min-height: 420px;
+    }
+
+    .banner-conteudo {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .linha-identificacao {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .banner h1 {
+        font-size: 43px;
+    }
+
+    .cabecalho-secao {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cabecalho-secao h2 {
+        font-size: 31px;
+    }
+
+    .painel-crime {
+        grid-template-columns: 42px 1fr;
+    }
+
+    .painel-principal {
+        padding: 35px 20px;
+    }
+
+    .painel-principal h3 {
+        font-size: 24px;
+    }
+
+    .painel-informacoes {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

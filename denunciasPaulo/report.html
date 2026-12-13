@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denúncias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Barra de navegação inicio bootstrap -->
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+      
+      <div class="container-fluid">
+      <a class="navbar-brand" href="/index.html">
+        <img class="logo" src="img/logo_navbar_semfundo.webp" alt="Voz Invisível">
+      </a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="/index.html">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="report.html">DENUNCIAS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/direitosRafa/css2/direitos.html">DIREITOS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/LeisArthur/CrimesPunicao/crimes_punicao.html">LEIS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/Matheuscontato/VOZINVISIVEL/onde_atuamos.html">CONTATO</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/politicasEprivacidades_san/politica_privacidade.html">POLITICA DE PRIVACIDADE</a>
+              </li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+    <!-- Barra de navegaçao fim   -->
+
+    <!-- Inicio container do formulário -->
+    <div class="container">
+        <div>
+        <h1>Registrar denúncia</h1>
+        <p>Preencha as informações abaixo para registrar sua denúncia.</p>
+        <!-- apenas pra fingir que os dados tao indo pra outro canto ->linha abaixo desse texto -->
+        <form action="cadastro.php" method="post" autocomplete="off"> 
+
+          <!-- formularios do cadastro do usuario (nome,cpf,cep,telefone,email) -->
+          <h3>Dados do denunciante</h3>
+          <p>
+            <label for="inome">Nome completo:</label>
+            <input class="formulario" type="text" name="nome" id="inome" required minlength="3" maxlength="100" placeholder="Digite seu nome completo">
+          </p>
+
+          <p>
+          <label for="icpf">CPF:</label>
+          <input class="formulario" type="text" name="cpf" id="icpf" required minlength="11" maxlength="11" placeholder="Digite apenas os números">
+          </p>
+
+          <p>
+          <label for="icep">CEP residencial:</label>
+            <input class="formulario" type="text" name="cep" id="icep" required minlength="8" maxlength="8" placeholder="Digite seu CEP">
+          </p>
+
+          <p>
+          <label for="itelefone">Telefone para contato:</label>
+          <input class="formulario" type="tel" name="telefone" id="itelefone" required placeholder="DDD + número">
+          </p>
+
+          <p>
+          <label for="iemail">E-mail:</label>
+          <input class="formulario" type="email" name="email" id="iemail" required placeholder="exemplo@email.com">
+          </p>
+
+          <!-- Formulario sobre a ocorrencia(crime,data do crime,hora do crime, descricao da ocorrencia) -->
+          <h3>Dados da ocorrência</h3>
+          <p>
+            <label for="icrime">Crime cometido:</label>
+            <select class="formulario" name="crime" id="icrime" required>
+              <option value="">Selecione um crime</option>
+              <option value="furto">Furto</option>
+              <option value="roubo">Roubo</option>
+              <option value="homicidio">Homicídio</option>
+              <option value="feminicidio">Feminicídio</option>
+              <option value="agressao_corporal">Agressao corporal</option>
+              <option value="violencia_domestica">Violência doméstica</option>
+              <option value="ameaca">Ameaça</option>
+              <option value="assedio">Assédio sexual</option>
+              <option value="estupro">Estupro</option>
+              <option value="estelionato">Estelionato</option>
+              <option value="racismo">Racismo</option>
+              <option value="trafico">Tráfico de drogas</option>
+              <option value="maus_tratos">Maus-tratos</option>
+              <option value="crime_cibernetico">Crime cibernético</option>
+              <option value="outro">Outro</option>
+              <option value="desconhecido">Não sei identificar</option>
+                    </select>
+          </p>
+
+          <p>
+            <label for="idata">Data do crime:</label>
+            <input class="formulario" type="date" name="data" id="idata" required>
+          </p>
+
+          <p>
+          <label for="ihora">Horário do crime:</label>
+          <input class="formulario" type="time" name="hora" id="ihora" required>
+          </p>
+              
+          <p>
+          <label for="idescricao">Descrição da ocorrência:</label>
+          <textarea class="formulario" name="descricao" id="idescricao" maxlength="2000" placeholder="Descreva o que aconteceu..."></textarea>
+          </p>
+
+          <!-- Aceitar com termos de privacidade(botao clicavel) -->
+          <p>
+          <input type="checkbox" name="privacidade" id="iprivacidade" required>
+          <label for="iprivacidade">Li a <a href="/politicasEprivacidades_san/politica_privacidade.html">Política de privacidade</a>.</label>
+          </p>
+
+          <!-- Botoes de envio e de limpar do formulario -->
+          <p>
+          <input class="botao_enviar" type="submit" value="Enviar denúncia">
+          <input class="botao_limpar" type="reset" value="Limpar">
+          </p>
+            </form>
+        </div>
+    </div>
+<!-- Fim container do formulario -->
+
+</body>
+</html>

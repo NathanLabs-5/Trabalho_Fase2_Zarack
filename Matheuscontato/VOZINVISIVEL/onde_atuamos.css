@@ -1,0 +1,377 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0c0c0c;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CABEÇALHO */
+
+
+/* CABEÇALHO */
+
+header {
+    width: 100%;
+    background-color: #080808 !important;
+    padding: 10px 8%;
+}
+
+.navbar {
+    background-color: #080808 !important;
+    padding: 0;
+}
+
+.navbar .container-fluid {
+    background-color: #080808;
+}
+
+.navbar-brand img {
+    width: 190px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.navbar-nav {
+    gap: 25px;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #c9a66b !important;
+}
+
+.navbar-toggler {
+    border: 1px solid #c9a66b;
+    background-color: transparent;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) saturate(100%) invert(75%) sepia(18%) saturate(700%) hue-rotate(355deg);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 2px rgba(201, 166, 107, .3);
+}
+
+.navbar-collapse {
+    background-color: #080808;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    width: 100%;
+    min-height: 480px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.95) 0%,
+            rgba(0, 0, 0, 0.75) 50%,
+            rgba(0, 0, 0, 0.30) 100%
+        ),
+        url("imgs-onde_atuamos/background-onde_atuamos-Matheus.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 10%;
+}
+
+.banner-conteudo {
+    max-width: 520px;
+}
+
+.subtitulo {
+    color: #c9a66b;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.banner h1 {
+    font-size: 55px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.banner-conteudo p {
+    color: #cccccc;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: inline-block;
+
+    background-color: #c9a66b;
+    color: #111;
+
+    padding: 14px 22px;
+
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: white;
+}
+
+
+/* TÍTULOS DAS SEÇÕES */
+
+.titulo-secao {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.titulo-secao > p {
+    color: #c9a66b;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.titulo-secao h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.titulo-secao span {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* REGIÕES DE ATUAÇÃO */
+
+.regioes {
+    padding: 90px 8%;
+    background-color: #111;
+}
+
+
+/* MAPA DA PARAÍBA */
+
+.mapa {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+.mapa img {
+    width: 100%;
+    max-width: 650px;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+
+
+/* CARDS DAS REGIÕES */
+
+.container-cards {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #191919;
+
+    padding: 30px 25px;
+
+    border-bottom: 2px solid #c9a66b;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #222;
+}
+
+.card h3 {
+    color: #c9a66b;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* CORES INDIVIDUAIS */
+
+.card:nth-child(1) {
+    border-bottom-color: #267ed0;
+}
+
+.card:nth-child(1) h3 {
+    color: #267ed0;
+}
+
+.card:nth-child(2) {
+    border-bottom-color: #d8a52e;
+}
+
+.card:nth-child(2) h3 {
+    color: #d8a52e;
+}
+
+.card:nth-child(3) {
+    border-bottom-color: #299653;
+}
+
+.card:nth-child(3) h3 {
+    color: #299653;
+}
+
+.card:nth-child(4) {
+    border-bottom-color: #c9433b;
+}
+
+.card:nth-child(4) h3 {
+    color: #c9433b;
+}
+
+/* NOSSA SEDE */
+
+.sede {
+    padding: 90px 8%;
+    background-color: #0c0c0c;
+}
+
+.sede-conteudo {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.sede-texto h3 {
+    color: #c9a66b;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.sede-texto p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.sede-mapa {
+    min-height: 280px;
+
+    background-color: #191919;
+
+    border: 1px solid #333;
+    border-bottom: 2px solid #c9a66b;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+}
+
+.sede-mapa p {
+    color: #c9a66b;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+
+/* SOBRE O PROJETO */
+
+.sobre {
+    padding: 85px 8%;
+    background-color: #151515;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #080808;
+    padding: 50px 8% 20px;
+    border-top: 1px solid #c9a66b;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.rodape h3 {
+    color: #c9a66b;
+    margin-bottom: 15px;
+}
+
+.rodape h4 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.rodape p,
+.rodape a {
+    color: #999;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.rodape a {
+    display: block;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape a:hover {
+    color: #c9a66b;
+}
+
+.rodape-final {
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+    text-align: center;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Consulta | VOZ INVISÍVEL</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="consulta.css">
+</head>
+<body>
+
+    <!-- Navbar simples com botão de voltar -->
+    <nav class="navbar navbar-dark navbar-custom scrolled">
+        <div class="container">
+            <a class="navbar-brand logo-link" href="index.html">
+                <img src="bria-rmbg3-cutout.png" alt="Logo Voz Invisível" class="logo-imagem">
+            </a>
+            <a href="index.html" class="nav-link" style="color: var(--accent-gold); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;">
+                ← Voltar ao Início
+            </a>
+        </div>
+    </nav>
+
+    <!-- Conteúdo da Página de Agendamento -->
+    <main class="pagina-consulta">
+        <div class="container">
+            <div class="caixa-consulta">
+                <div class="about-eyebrow" style="color: var(--accent-gold);">Atendimento Confidencial</div>
+                <h1 class="hero-title" style="font-size: clamp(1.8rem, 3vw, 2.5rem);">
+                    Agendar Consulta Jurídica
+                </h1>
+                <p class="hero-subtitle">
+                    Preencha os dados abaixo com o resumo da sua situação. Nossa equipe analisa cada solicitação sob sigilo absoluto e retorna em até 2 horas úteis.
+                </p>
+
+                <form action="#" method="post" class="form-pagina">
+                    <div class="campo-form">
+                        <label for="nomeCliente" class="rotulo-campo">Nome Completo / Empresa</label>
+                        <input type="text" class="form-control form-control-dark" id="nomeCliente" placeholder="Ex: Dr. Roberto Mendes / Grupo Alfa" required>
+                    </div>
+
+                    <div class="linha-dupla">
+                        <div>
+                            <label for="emailCliente" class="rotulo-campo">E-mail Corporativo</label>
+                            <input type="email" class="form-control form-control-dark" id="emailCliente" placeholder="nome@empresa.com.br" required>
+                        </div>
+                        <div>
+                            <label for="telefoneCliente" class="rotulo-campo">Telefone / WhatsApp</label>
+                            <input type="tel" class="form-control form-control-dark" id="telefoneCliente" placeholder="(11) 99999-0000" required>
+                        </div>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="areaSelect" class="rotulo-campo">Área de Interesse</label>
+                        <select class="form-select form-select-dark" id="areaSelect">
+                            <option value="Direito Empresarial">Direito Empresarial</option>
+                            <option value="Direito Civil e Contratos">Direito Civil e Contratos</option>
+                            <option value="Direito Tributário">Direito Tributário</option>
+                            <option value="Compliance e Governança">Compliance e Governança</option>
+                            <option value="Outro Assunto Estratégico">Outro Assunto Estratégico</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-form-ultimo">
+                        <label for="resumoCaso" class="rotulo-campo">Breve Resumo da Demanda</label>
+                        <textarea class="form-control form-control-dark" id="resumoCaso" rows="4" placeholder="Descreva sucintamente o contexto da sua consulta..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-gold-cta">Solicitar Atendimento</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mesmo Rodapé do site -->
+    <footer class="footer-minimal">
+        <div class="container">
+            <div class="rodape-linha">
+                <div class="rodape-marca">
+                    <span class="font-arch text-white text-uppercase" style="letter-spacing: 0.18em; font-size: 0.78rem;">
+                        VOZ INVISÍVEL
+                    </span>
+                    <span class="ms-2 d-none d-sm-inline">• Advocacia e Consultoria Jurídica</span>
+                </div>
+                <div class="rodape-info">
+                    <span>Av. Paulista, 1374 • São Paulo, SP • contato@vozinvisivel.adv.br</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
